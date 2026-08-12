@@ -3,7 +3,16 @@ from pathlib import Path
 
 from .modelos import Producto
 
-CAMPOS = ["id", "nombre", "categoria", "cantidad", "precio"]
+CAMPOS = [
+    "id",
+    "nombre",
+    "categoria",
+    "cantidad",
+    "precio",
+    "es_perecible",
+    "lote",
+    "fecha_caducidad",
+]
 
 
 def exportar_csv(productos: list[Producto], ruta: str | Path) -> Path:
@@ -12,5 +21,10 @@ def exportar_csv(productos: list[Producto], ruta: str | Path) -> Path:
         escritor = csv.DictWriter(archivo, fieldnames=CAMPOS)
         escritor.writeheader()
         for producto in productos:
-            escritor.writerow({campo: getattr(producto, campo) for campo in CAMPOS})
+            fila = {campo: getattr(producto, campo) for campo in CAMPOS}
+            fila["lote"] = producto.lote or ""
+            fila["fecha_caducidad"] = (
+                producto.fecha_caducidad.isoformat() if producto.fecha_caducidad else ""
+            )
+            escritor.writerow(fila)
     return ruta

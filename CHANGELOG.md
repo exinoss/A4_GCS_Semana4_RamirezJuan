@@ -4,6 +4,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y 
 
 ## [Unreleased]
 
+### Added
+
+- CR-004: campos `lote` y `fecha_caducidad` obligatorios para productos perecibles, incluidos en la exportación a CSV. (#1)
+
 ## [0.1.0] - 2026-08-11
 
 ### Added
