@@ -1,0 +1,14 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+*.egg-info/
+
+# Salidas de ejemplo
+*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store

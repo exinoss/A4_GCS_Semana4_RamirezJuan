@@ -1,0 +1,21 @@
+[project]
+name = "inventario"
+version = "0.1.0"
+description = "Sistema de Inventario - practica de control de cambios (GCS)"
+authors = [
+    { name = "Juan", email = "juanraar20@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+inventario = "inventario:main"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
