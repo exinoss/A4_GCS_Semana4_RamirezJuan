@@ -1,6 +1,6 @@
 [project]
 name = "inventario"
-version = "0.1.0"
+version = "1.1.0"
 description = "Sistema de Inventario - practica de control de cambios (GCS)"
 authors = [
     { name = "Juan", email = "juanraar20@gmail.com" }
